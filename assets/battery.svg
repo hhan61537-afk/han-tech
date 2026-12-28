@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <defs><linearGradient id="b" x2="1"><stop stop-color="#81998d"/><stop offset="1" stop-color="#d6dfcc"/></linearGradient></defs>
+  <rect width="900" height="500" fill="url(#b)"/>
+  <rect x="180" y="90" width="540" height="330" rx="24" fill="#e6eadf" stroke="#fff" stroke-width="12"/>
+  <rect x="720" y="205" width="35" height="100" rx="8" fill="#e6eadf"/>
+  <rect x="220" y="130" width="460" height="250" rx="10" fill="#31483d"/>
+  <rect x="250" y="160" width="400" height="190" rx="6" fill="#17271f"/>
+  <path d="l52 0-32 78h45l-75 86 25-65h-48z" transform="translate(390 205)" fill="#d8ff45"/>
+  <g fill="#d8ff45"><circle cx="380" cy="370" r="8"/><circle cx="520" cy="370" r="8"/></g>
+</svg>
